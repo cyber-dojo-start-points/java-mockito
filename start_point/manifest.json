@@ -1,14 +1,14 @@
 {
-  "display_name": "Java 27.0.1.1, Mockito 5.24.0",
+  "display_name": "Java 27.0.1.1, Mockito 5.25.0",
   "language": [
     "Java",
     "27.0.1.1"
   ],
   "test_framework": [
     "Mockito",
-    "5.24.0"
+    "5.25.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/java_mockito:e1910fc@sha256:7cca1698a842c151adf1ac3641485777c5ea476da0d74d6f08f30aff372d6cd4",
+  "image_name": "ghcr.io/cyber-dojo-languages/java_mockito:e1910fc@sha256:86d15e6a61f4b61bab213656d36ca7a1bee7834518201b7c6a97b3864b4adbb2",
   "visible_filenames": [
     "HikerTest.java",
     "Hiker.java",
